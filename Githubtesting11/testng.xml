@@ -1,0 +1,8 @@
+
+<suite name="Suite">
+  <test  name="Loginpagegittest">
+    <classes>
+      <class name="test.Loginpagegittest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
